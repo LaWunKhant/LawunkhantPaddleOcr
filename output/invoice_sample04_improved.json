@@ -1,0 +1,22 @@
+{
+  "file_name": "invoice_sample04.jpg",
+  "file_type": "image",
+  "extraction_success": true,
+  "total_pages": 1,
+  "total_text_elements": 0,
+  "invoice_data": {
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "vendor_name": null,
+    "total_amount": null,
+    "raw_texts": []
+  },
+  "detailed_results": [
+    {
+      "page": 1,
+      "texts": [],
+      "text_count": 0
+    }
+  ]
+}

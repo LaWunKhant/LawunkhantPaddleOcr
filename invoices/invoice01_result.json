@@ -1,0 +1,8 @@
+{
+  "invoice_number": "20250130-1",
+  "invoice_date": "2025/01/01",
+  "due_date": "2025/01/30",
+  "vendor_name": "太郎株式会社",
+  "total_amount": null,
+  "line_items": []
+}
